@@ -4,7 +4,7 @@
 - 英文 B2C 目录站 + 批发询盘站，品牌 **Little Companions**，主推产品 **KAKALOOM（SKU KKL25001）**：一款**触摸响应的毛绒陪伴宠物**（摸它会有类宠物的动作和声音）。
 - **它不是开放式对话 AI、不是语音助手、不是医疗/治疗器械**。全站已统一这一口径，新内容必须保持。
 - 当前状态：**只展示 + 询盘，在线结账关闭**；价格、运费、上市时间都是 TBD。目标市场：美国本土 48 州，从中国发货。
-- Design Lab（Season 1）：3 个 IP 角色概念（Bolster Lumpy / Sunny Spots / Tri-Eye Teal）做“$3 押金票”意向测试——**目前是演示流程，没有真实支付**。
+- Design Lab 当前暂停，访客可打开状态页。旧角色及付款地址保留暂停说明，全部 noindex。恢复活动以明确授权、活动规则和可靠的后端为前提。
 - 目标：Google 自然搜索 + AI 搜索（ChatGPT / Perplexity / Google AI 模式）引用 → 零售/批发询盘。
 
 ## 与 aibrobot.com 的关键词边界
@@ -15,12 +15,12 @@
 
 ## 品牌事实（所有页面、JSON-LD、llms.txt 必须一致）
 - 运营主体：Guangzhou PanPanTech Co., Ltd.（PanPanTech）；邮箱 info@panpantechnology.com
-- 产品：KAKALOOM KKL25001；供应商资料写 6 岁以上、110×170×220 mm、包装 220×150×275 mm、5V 充电（来源：`../分析报告/卡卡噜_B2C与B2B独立站可行性报告_2026-10-16.md`，**尚未用实物/正式规格书核实，页面上不要发布，TODO**）
-- 价格：零售价、批发价、MOQ、交期**全部未定**。Design Lab 页面写的 “$79–$129 TBD” 只是意向测试价格带，不能当售价引用。
+- 产品：KAKALOOM KKL25001；供应商资料写 6 岁以上、110×170×220 mm、包装 220×150×275 mm、5V 充电（来源：`../分析报告/卡卡噜_B2C与B2B独立站可行性报告_2026-10-16.md`，**尚未用实物/正式规格书核实，公开规格待核实**）
+- 价格：零售价、批发价、MOQ 和交期仍待确认，官网关闭结账。
 - 供应商资料称“离线使用、无需配套 App”，页面已写成“supplier materials describe…，待零售版确认”——保持这种措辞。
 - 英文名字识别、语音响应、App/Wi‑Fi 功能：**未核实**，不得作为卖点。
-- TODO：品牌命名不统一（域名 panpanbuddy / 品牌 Little Companions / 产品 KAKALOOM / 页面标题里偶尔出现 PanPanTech），需用户确定主品牌后统一 Organization JSON-LD。
-- TODO：公司英文地址（隐私页还写着 “still needed”）。
+- 命名分工：Little Companions 是店铺，Guangzhou PanPanTech Co., Ltd. 是运营主体，KAKALOOM 是商品品牌，panpanbuddy.com 是域名。
+- TODO：公司英文地址，用于完成正式公开政策。。
 
 ## 内容规范（儿童玩具 + 情绪类产品，红线）
 1. **安全认证不能编造**：EN71、ASTM F963、CPC/CPSIA、CE、FCC、UKCA 等，只有拿到**对应 KKL25001 零售版**的完整测试报告（报告编号、实验室、日期）后才能写。供应商 PPT 只有 CE/FCC 图标、没有对应报告 → 现在一律不写，也不要放认证图标。
@@ -34,18 +34,18 @@
 - 每页开头 40–60 词直接回答“这是什么 / 不是什么 / 现在能不能买”，再放询盘入口（contact.html 或 wholesale.html）。
 - FAQ 用 FAQPage JSON-LD（index.html、guides.html 已有），问答要和页面可见文字一致。
 - 标题 ≤ 60 字符，description ≤ 155 字符。
-- 新页面要同步：`sitemap.xml`（改 lastmod）、`llms.txt`（待新建）、站内导航/内链。
-- 不进 sitemap：404、design-lab 的 ticket-*/funded/failed（已 noindex）、privacy/terms（草稿 noindex）、Google 验证文件。
+- 新页面要同步：`sitemap.xml`（改 lastmod）、`llms.txt`、站内导航/内链。
+- 不进 sitemap：全部 Design Lab 页面、privacy/terms、404 和 Google 验证文件。
 
 ## 技术
-- 纯静态 HTML，**GitHub Pages 从 `main` 分支根目录直接上线**（push main 即发布）；CNAME = `www.panpanbuddy.com`，DNS 在阿里云；apex 301 → www（已验证）。
-- 没有构建步骤、没有本地定时部署、没有测试脚本。`README-PREVIEW.md` 是旧的本地预览说明（路径 /workspace/kakaloom-preview），已过时。
+- 纯静态 HTML，**GitHub Pages 从 main 分支根目录直接上线**。CNAME 为 www.panpanbuddy.com，DNS 在阿里云。
+- 没有构建步骤和本地定时部署。预览见 README-PREVIEW.md。
 - 本地相邻目录 `../kakaloom-store` 是 WordPress/WooCommerce 方案的草稿（无 Git 远程），**不是**线上源码。线上唯一编辑源 = 本仓库。
-- GA4：`G-S13Z8KP7ML`（媒体资源 562328060，账号 PanPanTech 414295528），代码直接写在每个 HTML 的 `<head>`。design-lab 的 ticket-success/ticket-cancel/ticket-failed/funded/failed 5 个页面**没装 GA4**。
+- GA4 使用 G-S13Z8KP7ML（资源 562328060）。公开页面包含 GA4 标签。标记关键事件需要在 GA4 属性中操作。
 - GSC：domain 资源 `sc-domain:panpanbuddy.com`，验证文件 `googled76eafbdc95b214b.html`（勿删）。
-- 询盘：⚠️ `contact.html` 的表单带 `data-mock-form`，`js/site.js` 拦截提交后只显示成功提示并清空——**不发送到任何服务器，询盘会丢失**。目前唯一真实渠道是 mailto:info@panpantechnology.com。
-- 转化事件（待加）：`generate_lead`（表单真实提交成功后）、`contact_click`（mailto 点击）。参照 panpantechnology.com 的做法（表单 → `https://inquiry.panpantechnology.com/api/inquiries`）。
-- `llms.txt`：**缺失（线上 404）**，待新建。
+- 询盘保留邮箱入口。共享 Worker 的状态接口确认本站可用后才显示表单。成功须由后端确认 CRM 或飞书已保存。
+- 转化事件为成功保存时的 `generate_lead` 和点击邮箱时的 `contact_click`，不传表单答案。邮件点击代表联系意向。
+- `llms.txt` 包含商品、买家指南和联系入口。用 Search Console 实测索引与曝光。
 
 ## 数据基线（2026-11-29 体检）
 - GSC 近 3 个月：3 点击 / 45 曝光 / CTR 6.7% / 平均排名 11.9。查询词只有 `kakaloom`（3 点击、28 曝光、排名 6.2）和 1 个无关词。

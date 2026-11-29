@@ -21,7 +21,7 @@
     gtag('config', 'G-S13Z8KP7ML');
   </script>
   <title>Contact Little Companions · KAKALOOM</title>
-  <meta name="description" content="Questions about KAKALOOM, wholesale, or Design Lab. This form is a preview and does not submit. Email info@panpantechnology.com. Checkout is not open yet.">
+  <meta name="description" content="Contact Little Companions for KAKALOOM product questions and wholesale enquiries. Email info@panpantechnology.com.">
   <link rel="canonical" href="https://www.panpanbuddy.com/contact.html">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -30,7 +30,7 @@
   <meta property="og:site_name" content="Little Companions">
   <meta property="og:locale" content="en">
   <meta property="og:title" content="Contact Little Companions · KAKALOOM">
-  <meta property="og:description" content="Questions about KAKALOOM, wholesale, or Design Lab. This form is a preview and does not submit. Email info@panpantechnology.com. Checkout is not open yet.">
+  <meta property="og:description" content="Contact Little Companions for KAKALOOM product questions and wholesale enquiries. Email info@panpantechnology.com.">
   <meta property="og:url" content="https://www.panpanbuddy.com/contact.html">
   <meta property="og:image" content="https://www.panpanbuddy.com/assets/clean/scene-sofa.jpg">
   <meta property="og:image:alt" content="Three KAKALOOM companions in soft colors on a yellow sofa">
@@ -38,7 +38,7 @@
   <meta property="og:image:height" content="984">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact Little Companions · KAKALOOM">
-  <meta name="twitter:description" content="Questions about KAKALOOM, wholesale, or Design Lab. This form is a preview and does not submit. Email info@panpantechnology.com. Checkout is not open yet.">
+  <meta name="twitter:description" content="Contact Little Companions for KAKALOOM product questions and wholesale enquiries. Email info@panpantechnology.com.">
   <meta name="twitter:image" content="https://www.panpanbuddy.com/assets/clean/scene-sofa.jpg">
   <meta name="twitter:image:alt" content="Three KAKALOOM companions in soft colors on a yellow sofa">
   <link rel="stylesheet" href="css/site.css">
@@ -46,7 +46,7 @@
 <body class="lc-site">
   <a class="lc-skip" href="#main">Skip to content</a>
   
-  <div class="lc-announcement">Catalog + enquiry · Online checkout closed · <a href="/design-lab/">Design Lab Season 1</a></div>
+  <div class="lc-announcement">Catalog + enquiry · Online checkout closed</div>
   <header class="lc-header">
     <div class="lc-container lc-nav">
       <a class="lc-brand" href="/">
@@ -70,41 +70,35 @@
 
 <div class="lc-container lc-page">
   <div class="lc-page-heading">
-    <div class="lc-eyebrow"><span></span> CONTACT</div>
-    <h1>Questions about KAKALOOM,<br>wholesale, or Design <em>Lab?</em></h1>
-    <p>Send an enquiry — we read every message. Online checkout for finished goods is <strong>not open yet</strong>.</p>
+    <h1>Contact <em>Little Companions</em></h1>
+    <p>Ask about KAKALOOM, product availability or wholesale. Online checkout is closed.</p>
   </div>
   <div class="lc-page-content">
     <div class="lc-inquiry-grid">
       <div>
-        <h2>Let’s talk.</h2>
-        <p>Use the form for product, wholesale, or Design Lab questions. For Lab ticket payment issues (when live), include your order email and approximate time (America/Tijuana reference OK).</p>
-        <p><strong>Direct email:</strong> <a href="mailto:info@panpantechnology.com">info@panpantechnology.com</a></p>
-        <p>Formal notices by email to <strong>info@panpantechnology.com</strong>. Physical mailing address: <em>[paste from business license EN translation — still needed before Privacy/Terms go public]</em></p>
-        <h3>Buying for a business?</h3>
-        <p><a href="wholesale.html">See wholesale</a> for store and quantity context.</p>
+        <h2>Email us</h2>
+        <p><a href="mailto:info@panpantechnology.com">info@panpantechnology.com</a></p>
+        <p>For wholesale, include your store name, destination and estimated quantity.</p>
+        <p><a href="/wholesale.html">What to include in a wholesale enquiry</a></p>
       </div>
       <div>
-        <form class="lc-form" data-mock-form action="#" method="post">
-          <label>Full name *<input name="full_name" required autocomplete="name"></label>
-          <label>Email *<input type="email" name="email" required autocomplete="email"></label>
-          <label>Country<input name="country" placeholder="US / EU / other"></label>
-          <label>Company<input name="company" autocomplete="organization"></label>
-          <label>Enquiry type *
-            <select name="enquiry_type" required>
-              <option value="">Select…</option>
-              <option>Product</option>
-              <option>Wholesale</option>
-              <option>Design Lab</option>
-              <option>Other</option>
+        <form class="lc-form" data-inquiry-form data-endpoint="https://inquiry.panpantechnology.com/api/inquiries" method="post" hidden>
+          <label>Full name <input name="name" required minlength="2" maxlength="100" autocomplete="name"></label>
+          <label>Email <input type="email" name="email" required maxlength="254" autocomplete="email"></label>
+          <label>Country or region (optional) <input name="country" maxlength="100" autocomplete="country-name"></label>
+          <label>Company (optional) <input name="company" maxlength="150" autocomplete="organization"></label>
+          <label>Enquiry type
+            <select name="topic" required>
+              <option value="">Choose a topic</option>
+              <option value="product">Product</option>
+              <option value="wholesale">Wholesale</option>
+              <option value="other">Other</option>
             </select>
           </label>
-          <label>SKU or concept<input name="sku_or_concept" placeholder="e.g. KKL25001 or Bolster Lumpy"></label>
-          <label>Message *<textarea name="message" required></textarea></label>
-          <label class="lc-check"><input type="checkbox" name="opt_in_updates"> Email me product/Lab updates (optional)</label>
-          <button class="lc-button" type="submit">Send enquiry (preview)</button>
-          <p class="lc-form-note">Preview UI — this form does not submit to a server. Prefer <a href="mailto:info@panpantechnology.com">mailto:info@panpantechnology.com</a> for real messages.</p>
-          <p class="lc-boundary" data-form-success hidden tabindex="-1">Thanks — we received your enquiry (preview). This is not an order confirmation.</p>
+          <label>Message <textarea name="message" required maxlength="3000" aria-describedby="inquiry-guidance"></textarea></label>
+          <p class="lc-form-note" id="inquiry-guidance">Adults can use this form to contact us. Please leave out children's personal details and payment information. See the <a href="/privacy.html">privacy notice</a>.</p>
+          <button class="lc-button" type="submit">Send enquiry</button>
+          <p class="lc-form-note" data-inquiry-status role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
@@ -137,7 +131,7 @@
       <div>
         <h2>REACH US</h2>
         <a href="mailto:info@panpantechnology.com">info@panpantechnology.com</a>
-        <a href="contact.html">Enquiry form</a>
+        <a href="contact.html">Contact options</a>
       </div>
     </div>
     <div class="lc-container lc-footer-bottom">

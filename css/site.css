@@ -60,6 +60,7 @@
 .lc-outcome p{color:var(--lc-muted);font-size:15px}
 .lc-outcome .lc-hero-actions{justify-content:center;flex-wrap:wrap}
 .lc-form{display:grid;gap:16px}
+.lc-form[hidden]{display:none}
 .lc-form label{display:grid;gap:6px;font-size:12px;font-weight:500;color:var(--lc-ink)}
 .lc-form input,.lc-form select,.lc-form textarea{border:1px solid #d7d4c8;background:#fffdf9;border-radius:3px;padding:12px;font-size:14px;color:var(--lc-ink);width:100%}
 .lc-form textarea{min-height:140px;resize:vertical}
