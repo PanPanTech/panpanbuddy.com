@@ -1,20 +1,12 @@
-# Little Companions / KAKALOOM — local static preview
+# Little Companions local preview
 
-**Mode:** Catalog + enquiry · Checkout closed · Hosting purchase paused  
-**Serve:** `python3 -m http.server 8765 --directory /workspace/kakaloom-preview`  
-**URL:** http://127.0.0.1:8765/
+From this repository, run:
 
-## Pages
-- `/` Home
-- `/product.html` KKL25001 PDP
-- `/how-it-works.html`
-- `/guides.html`
-- `/design-lab/` Season 1 + ticket rules
-- `/design-lab/bolster-lumpy.html` · `tri-eye-teal.html` · `sunny-spots.html`
-- `/design-lab/ticket-success.html` · `ticket-cancel.html` · `funded.html` · `failed.html` · `ticket-failed.html`
-- `/about.html` · `/contact.html` · `/wholesale.html`
-- `/privacy.html` · `/terms.html` (draft stubs)
+```powershell
+python -m http.server 8765 --bind 127.0.0.1
+```
 
-## Banners
-- Sitewide: LOCAL PREVIEW
-- Design Lab: PREVIEW · IP authorization pending — not public
+Open http://127.0.0.1:8765/. Use `/guides.html` for the product FAQ and buying
+guides, `/wholesale.html` for retailer enquiries, and `/contact.html` for the
+contact options. The enquiry form uses a production service limited to
+approved origins. Local preview uses the email option. Design Lab is paused.
