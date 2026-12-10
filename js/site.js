@@ -21,9 +21,14 @@
   if (form) {
     var button = form.querySelector('button[type="submit"]');
     var status = form.querySelector('[data-inquiry-status]');
-    var topics = { product: 'Product', wholesale: 'Wholesale', other: 'Other' };
-    var topic = new URLSearchParams(window.location.search).get('topic');
+    var topics = { product: 'Product', concept: 'Design Lab concept', wholesale: 'Wholesale', other: 'Other' };
+    var params = new URLSearchParams(window.location.search);
+    var topic = params.get('topic');
+    var conceptParam = (params.get('concept') || '').trim().slice(0, 80);
     if (Object.hasOwn(topics, topic)) form.elements.topic.value = topic;
+    if (conceptParam && !form.elements.message.value.trim()) {
+      form.elements.message.value = 'Interested in Design Lab concept: ' + conceptParam + '\n';
+    }
 
     form.addEventListener('submit', async function (event) {
       event.preventDefault();
@@ -53,7 +58,9 @@
             email: String(fields.get('email')).trim(),
             country: String(fields.get('country')).trim(),
             company: String(fields.get('company')).trim(),
-            product_interest: enquiryType === 'other' ? 'Little Companions' : 'KAKALOOM KKL25001',
+            product_interest: enquiryType === 'concept'
+              ? (conceptParam ? 'Design Lab: ' + conceptParam : 'Design Lab concepts')
+              : (enquiryType === 'other' ? 'Little Companions' : 'KAKALOOM KKL25001'),
             message: topics[enquiryType] + ' enquiry:\n' + message,
             site_domain: 'www.panpanbuddy.com',
             page_url: 'https://www.panpanbuddy.com/contact.html',

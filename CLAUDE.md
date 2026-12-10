@@ -4,7 +4,7 @@
 - 英文 B2C 目录站 + 批发询盘站，品牌 **Little Companions**，主推产品 **KAKALOOM（SKU KKL25001）**：一款**触摸响应的毛绒陪伴宠物**（摸它会有类宠物的动作和声音）。
 - **它不是开放式对话 AI、不是语音助手、不是医疗/治疗器械**。全站已统一这一口径，新内容必须保持。
 - 当前状态：**只展示 + 询盘，在线结账关闭**；价格、运费、上市时间都是 TBD。目标市场：美国本土 48 州，从中国发货。
-- Design Lab 当前暂停，访客可打开状态页。旧角色及付款地址保留暂停说明，全部 noindex。恢复活动以明确授权、活动规则和可靠的后端为前提。
+- Design Lab 当前为**纯概念展示 + 意向询盘**模式（DUMIMI 小怪兽系列概念壳体，含 Bolster Lumpy / Tri-Eye Teal / Sunny Spots 及参考画廊），**无在线结账、无押金/付费投票流程**。历史遗留的 5 个付款/投票状态页（`ticket-*` / `funded` / `failed`）保留停用说明且全部 `noindex`、不进 sitemap。
 - 目标：Google 自然搜索 + AI 搜索（ChatGPT / Perplexity / Google AI 模式）引用 → 零售/批发询盘。
 
 ## 与 aibrobot.com 的关键词边界
@@ -35,7 +35,7 @@
 - FAQ 用 FAQPage JSON-LD（index.html、guides.html 已有），问答要和页面可见文字一致。
 - 标题 ≤ 60 字符，description ≤ 155 字符。
 - 新页面要同步：`sitemap.xml`（改 lastmod）、`llms.txt`、站内导航/内链。
-- 不进 sitemap：全部 Design Lab 页面、privacy/terms、404 和 Google 验证文件。
+- 不进 sitemap：Design Lab 的 5 个旧状态页（`ticket-*` / `funded` / `failed`）、privacy/terms、404 和 Google 验证文件。
 
 ## 技术
 - 纯静态 HTML，**GitHub Pages 从 main 分支根目录直接上线**。CNAME 为 www.panpanbuddy.com，DNS 在阿里云。
