@@ -270,3 +270,21 @@ body.lc-site{background:var(--lc-bg)}
   .lc-nav-cta{display:none}
   .lc-links.is-open .lc-nav-cta{display:inline-flex}
 }
+
+/* Homepage hero photo: a little larger, caption fully below the photo */
+@media (min-width: 781px) {
+  .lc-hero-visual--photo .lc-hero-frame {
+    width: min(100%, 600px);
+  }
+  .lc-hero-visual--photo {
+    min-height: 0;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+  .lc-hero-visual--photo .lc-hero-caption {
+    position: static;
+    width: min(100%, 600px);
+    padding-inline: 0;
+  }
+}
