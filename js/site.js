@@ -21,13 +21,25 @@
   if (form) {
     var button = form.querySelector('button[type="submit"]');
     var status = form.querySelector('[data-inquiry-status]');
-    var topics = { product: 'Product', concept: 'Design Lab concept', wholesale: 'Wholesale', other: 'Other' };
+    var topics = {
+      wholesale: 'Wholesale / Bulk Order',
+      oem: 'OEM / ODM Custom',
+      concept: 'IP Co-Creation / Design Lab',
+      sample: 'Sample Request (KAKALOOM)',
+      other: 'Other',
+      product: 'Sample Request (KAKALOOM)'
+    };
     var params = new URLSearchParams(window.location.search);
     var topic = params.get('topic');
     var conceptParam = (params.get('concept') || '').trim().slice(0, 80);
-    if (Object.hasOwn(topics, topic)) form.elements.topic.value = topic;
-    if (conceptParam && !form.elements.message.value.trim()) {
-      form.elements.message.value = 'Interested in Design Lab concept: ' + conceptParam + '\n';
+    var modelParam = (params.get('model') || '').trim().slice(0, 80);
+    if (Object.prototype.hasOwnProperty.call(topics, topic)) form.elements.topic.value = topic === 'product' ? 'sample' : topic;
+    if (!form.elements.message.value.trim()) {
+      if (conceptParam) {
+        form.elements.message.value = 'Interested in IP shell / Design Lab concept: ' + conceptParam + '\n';
+      } else if (modelParam) {
+        form.elements.message.value = 'Interested in model: ' + modelParam + '\n';
+      }
     }
 
     form.addEventListener('submit', async function (event) {
@@ -38,7 +50,7 @@
       var name = String(fields.get('name')).trim();
       var message = String(fields.get('message')).trim();
       var enquiryType = String(fields.get('topic'));
-      if (name.length < 2 || !message || !Object.hasOwn(topics, enquiryType)) {
+      if (name.length < 2 || !message || !Object.prototype.hasOwnProperty.call(topics, enquiryType)) {
         status.textContent = 'Enter a name of at least two characters, a topic and a message.';
         return;
       }
@@ -47,6 +59,18 @@
       status.textContent = 'Sending your enquiry…';
       var controller = new AbortController();
       var timeout = window.setTimeout(function () { controller.abort(); }, 15000);
+      var productInterest;
+      if (enquiryType === 'concept') {
+        productInterest = conceptParam ? 'IP Showcase: ' + conceptParam : 'IP Showcase / Design Lab';
+      } else if (enquiryType === 'oem') {
+        productInterest = 'OEM / ODM Custom';
+      } else if (enquiryType === 'wholesale') {
+        productInterest = modelParam ? 'Wholesale: ' + modelParam : 'Wholesale / Bulk Order';
+      } else if (enquiryType === 'sample' || enquiryType === 'product') {
+        productInterest = modelParam ? 'Sample: ' + modelParam : 'KAKALOOM KKL25001';
+      } else {
+        productInterest = 'PanPanBuddy';
+      }
       try {
         var response = await fetch(form.dataset.endpoint, {
           method: 'POST',
@@ -58,13 +82,11 @@
             email: String(fields.get('email')).trim(),
             country: String(fields.get('country')).trim(),
             company: String(fields.get('company')).trim(),
-            product_interest: enquiryType === 'concept'
-              ? (conceptParam ? 'Design Lab: ' + conceptParam : 'Design Lab concepts')
-              : (enquiryType === 'other' ? 'Little Companions' : 'KAKALOOM KKL25001'),
+            product_interest: productInterest,
             message: topics[enquiryType] + ' enquiry:\n' + message,
             site_domain: 'www.panpanbuddy.com',
             page_url: 'https://www.panpanbuddy.com/contact.html',
-            page_title: 'Contact Little Companions',
+            page_title: 'Get a Quote · PanPanBuddy',
             language: 'en'
           })
         });

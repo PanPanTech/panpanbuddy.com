@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
 
+Disallow: /design-lab/ticket-success.html
+Disallow: /design-lab/ticket-failed.html
+Disallow: /design-lab/ticket-cancel.html
+Disallow: /design-lab/funded.html
+Disallow: /design-lab/failed.html
+Disallow: /privacy.html
+Disallow: /terms.html
+
 Sitemap: https://www.panpanbuddy.com/sitemap.xml
