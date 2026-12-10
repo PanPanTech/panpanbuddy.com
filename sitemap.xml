@@ -7,44 +7,50 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.panpanbuddy.com/catalog.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.panpanbuddy.com/oem-odm.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://www.panpanbuddy.com/product.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.panpanbuddy.com/how-it-works.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://www.panpanbuddy.com/wholesale.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.panpanbuddy.com/guides.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.panpanbuddy.com/journal/what-kakaloom-is.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.panpanbuddy.com/about.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/contact.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.panpanbuddy.com/wholesale.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://www.panpanbuddy.com/how-it-works.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.panpanbuddy.com/guides.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.panpanbuddy.com/about.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -52,36 +58,48 @@
     <loc>https://www.panpanbuddy.com/design-lab/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/design-lab/bolster-lumpy.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/design-lab/tri-eye-teal.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/design-lab/sunny-spots.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://www.panpanbuddy.com/journal/what-kakaloom-is.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/journal/touch-responsive-plush-pet.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.55</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/journal/interactive-plush-without-an-app.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.55</priority>
   </url>
   <url>
     <loc>https://www.panpanbuddy.com/journal/interactive-plush-wholesale-guide.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.55</priority>
   </url>
 </urlset>
